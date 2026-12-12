@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Ali Mert Cesur
 
-<!--
-**aliimertcesur/aliimertcesur** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Mobile Application Developer** building offline-first, testable, and user-centric mobile applications. I focus on Clean Architecture, maintainable code quality, and modern mobile engineering practices.
 
-Here are some ideas to get you started:
+#### Technologies & Engineering Practices
+- **Mobile Development:** Flutter (Dart), SwiftUI (iOS), Kotlin & Jetpack Compose (Android), React Native (TypeScript)
+- **Architecture & State Management:** Feature-First Clean Architecture, MVVM, Riverpod, BLoC
+- **Local Persistence & Sync:** Drift (SQLite), SwiftData, Offline-First Data Flows
+- **Engineering Quality:** Unit & Widget Testing, GitHub Actions (CI/CD), Static Code Analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Current Project
+- **KasaFlow** *(In Progress)* — An offline-first personal finance and budget tracker built with Flutter, Riverpod, and Drift (SQLite).
+
+#### Connect with Me
+
+- **Email:** alimertcesur@hotmail.com
