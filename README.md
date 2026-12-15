@@ -9,6 +9,7 @@ I'm a **Mobile Application Developer** building offline-first, testable, and use
 - **Engineering Quality:** Unit & Widget Testing, GitHub Actions (CI/CD), Static Code Analysis
 
 #### Featured Projects
+- **[PulseBoard](https://github.com/aliimertcesur/pulseboard)** (`v1.0.0` · **[Live Demo](https://aliimertcesur.github.io/pulseboard/)**) — Real-time market & watchlist tracker built with React Native (Expo), TypeScript, TanStack Query, Zustand, and Zod.
 - **[KasaFlow](https://github.com/aliimertcesur/kasaflow)** (`v1.0.0` · **[Live Demo](https://aliimertcesur.github.io/kasaflow/)**) — Offline-first personal finance & budget tracker built with Flutter, Riverpod, Drift (SQLite), and `fl_chart` under Feature-First Clean Architecture.
 
 #### Connect with Me
