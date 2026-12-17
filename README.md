@@ -1,18 +1,23 @@
-### Hi, I'm Ali Mert Cesur
+# Hi, I'm Ali Mert Cesur
 
-I'm a **Mobile Application Developer** building offline-first, testable, and user-centric mobile applications. I focus on Clean Architecture, maintainable code quality, and modern mobile engineering practices.
+**Computer Engineer & Mobile / Full-Stack Developer** based in Ankara, Türkiye — building offline-first mobile applications, resilient real-time dashboards, and AI-assisted e-commerce intelligence tools.
 
-#### Technologies & Engineering Practices
-- **Mobile Development:** Flutter (Dart), SwiftUI (iOS), Kotlin & Jetpack Compose (Android), React Native (TypeScript)
-- **Architecture & State Management:** Feature-First Clean Architecture, MVVM, Riverpod, BLoC
-- **Local Persistence & Sync:** Drift (SQLite), SwiftData, Offline-First Data Flows
-- **Engineering Quality:** Unit & Widget Testing, GitHub Actions (CI/CD), Static Code Analysis
+### Background & Highlights
+- **B.S. in Computer Engineering** — Atılım University
+- **#1 Prize Winner in Swift iOS App Development** & AI Software Track (*coderspace.io*, 2025)
+- **Google Game & Application Development Academy** Graduate & Certified Flutter Developer
+- **Amazon FBA E-Commerce Founder** — Multi-marketplace US & Azerbaijan product operations
+- **Enterprise Engineering Internships** — Oracle (SQL Product Catalog), Anadolu Agency (ASP.NET / C#), Ministry of Labor & Social Security IT
 
-#### Featured Projects
-- **[FocusPulse](https://github.com/aliimertcesur/focuspulse)** (`v1.0.0` · **Native iOS**) — Modular Pomodoro focus timer, habit streak & productivity analytics app built with Swift 6, SwiftUI, `@Observable`, and Apple `Swift Charts`.
-- **[PulseBoard](https://github.com/aliimertcesur/pulseboard)** (`v1.0.0` · **[Live Demo](https://aliimertcesur.github.io/pulseboard/)**) — Real-time market & watchlist tracker built with React Native (Expo), TypeScript, TanStack Query, Zustand, and Zod.
-- **[KasaFlow](https://github.com/aliimertcesur/kasaflow)** (`v1.0.0` · **[Live Demo](https://aliimertcesur.github.io/kasaflow/)**) — Offline-first personal finance & budget tracker built with Flutter, Riverpod, Drift (SQLite), and `fl_chart` under Feature-First Clean Architecture.
+### Featured Projects
+- **[FbaPulse](https://github.com/aliimertcesur/fbapulse)** (`v1.0.0`) — AI-assisted Amazon FBA catalog, unit-economics margin engine, listing SEO scorer & restock forecasting API (`Python` · `FastAPI` · `SQLite` · `Pydantic v2`)
+- **[FocusPulse](https://github.com/aliimertcesur/focuspulse)** (`v1.0.0`) — Native iOS Pomodoro engine, habit streak & productivity analytics app (`Swift 6` · `SwiftUI` · `Observation` · `Swift Charts`)
+- **[KasaFlow](https://github.com/aliimertcesur/kasaflow)** (`v1.0.0`) — Offline-first personal finance, budget threshold & analytics app (`Flutter` · `Riverpod` · `Drift SQLite`) · [Live Demo](https://aliimertcesur.github.io/kasaflow/)
+- **[PulseBoard](https://github.com/aliimertcesur/pulseboard)** (`v1.0.0`) — Resilient real-time crypto market tracker with offline snapshot fallback (`React Native` · `Expo` · `TypeScript` · `TanStack Query` · `Zod`) · [Live Demo](https://aliimertcesur.github.io/pulseboard/)
 
-#### Connect with Me
+### Core Stack
+`Flutter / Dart` · `Swift 6 / SwiftUI` · `React Native / TypeScript` · `Python / FastAPI` · `SQL / SQLite` · `C# / ASP.NET` · `Firebase` · `GitHub Actions CI/CD`
 
-- **Email:** alimertcesur@hotmail.com
+### Connect
+- **LinkedIn**: [linkedin.com/in/alimertcesur](https://www.linkedin.com/in/alimertcesur)
+- **Email**: [alimertcesur@hotmail.com](mailto:alimertcesur@hotmail.com)
