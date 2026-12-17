@@ -19,5 +19,4 @@
 `Flutter / Dart` · `Swift 6 / SwiftUI` · `React Native / TypeScript` · `Python / FastAPI` · `SQL / SQLite` · `C# / ASP.NET` · `Firebase` · `GitHub Actions CI/CD`
 
 ### Connect
-- **LinkedIn**: [linkedin.com/in/alimertcesur](https://www.linkedin.com/in/alimertcesur)
 - **Email**: [alimertcesur@hotmail.com](mailto:alimertcesur@hotmail.com)
