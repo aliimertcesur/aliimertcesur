@@ -10,6 +10,7 @@
 - **Enterprise Engineering Internships** — Oracle (SQL Product Catalog), Anadolu Agency (ASP.NET / C#), Ministry of Labor & Social Security IT
 
 ### Featured Projects
+- **[ShopOrbit](https://github.com/aliimertcesur/shoporbit)** (`v1.0.0`) — Feature-First e-commerce storefront, promo cart engine & Firestore-ready order flow (`Flutter` · `Riverpod` · `Material 3`) · [Live Demo](https://aliimertcesur.github.io/shoporbit/)
 - **[FbaPulse](https://github.com/aliimertcesur/fbapulse)** (`v1.0.0`) — AI-assisted Amazon FBA catalog, unit-economics margin engine, listing SEO scorer & restock forecasting API (`Python` · `FastAPI` · `SQLite` · `Pydantic v2`)
 - **[FocusPulse](https://github.com/aliimertcesur/focuspulse)** (`v1.0.0`) — Native iOS Pomodoro engine, habit streak & productivity analytics app (`Swift 6` · `SwiftUI` · `Observation` · `Swift Charts`)
 - **[KasaFlow](https://github.com/aliimertcesur/kasaflow)** (`v1.0.0`) — Offline-first personal finance, budget threshold & analytics app (`Flutter` · `Riverpod` · `Drift SQLite`) · [Live Demo](https://aliimertcesur.github.io/kasaflow/)
